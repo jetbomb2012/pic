@@ -1,42 +1,137 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>PIC3 圖庫 - pic3.28825252.xyz</title>
-<style>body{font-family:sans-serif;padding:20px;background:#111;color:#eee}h1{color:#0af}.info{color:#aaa;margin-bottom:18px}img{display:block;width:260px;height:auto;margin:8px;background:#222;border-radius:6px}</style>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>認識名人 — 四大領域風雲人物</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: "Noto Serif TC", "Songti TC", serif;
+    background: linear-gradient(160deg, #0c0a0f 0%, #1c1622 50%, #0c0a0f 100%);
+    color: #ead9c0; min-height: 100vh; }
+  .hero { text-align: center; padding: 44px 20px 16px; }
+  .hero h1 { font-size: 2.7em; letter-spacing: 0.26em; color: #f2b65a; text-shadow: 0 0 30px rgba(242,182,90,.4); }
+  .hero .sub { margin-top: 10px; color: #b0956a; letter-spacing: 0.14em; }
+  .stats { display: flex; justify-content: center; gap: 14px; margin: 20px 0 8px; flex-wrap: wrap; }
+  .stat { background: rgba(255,235,190,.05); border: 1px solid rgba(242,182,90,.28); border-radius: 10px; padding: 10px 20px; text-align: center; }
+  .stat .n { font-size: 1.45em; font-weight: bold; }
+  .stat .t { font-size: 0.8em; color: #9a8260; }
+  .c-pol { color: #7fb3ff; } .c-biz { color: #ffd98a; } .c-ent { color: #f2a65a; } .c-yt { color: #ff8f9a; }
+  .filterbar { text-align: center; margin: 16px 0 28px; }
+  .filterbar button {
+    background: rgba(255,235,190,.06); color: #d8c090; border: 1px solid rgba(242,182,90,.3);
+    border-radius: 6px; padding: 8px 20px; margin: 4px 5px; cursor: pointer; font-family: inherit; font-size: 1em; }
+  .filterbar button.on { background: #f2b65a; color: #241a10; font-weight: bold; }
+  .grid { max-width: 1240px; margin: 0 auto; padding: 0 20px 60px;
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 13px; }
+  .card { background: rgba(255,235,190,.04); border: 1px solid rgba(242,182,90,.2); border-radius: 10px;
+    overflow: hidden; text-align: center; transition: transform .15s, border-color .15s; }
+  .card:hover { transform: translateY(-3px); border-color: #f2b65a; }
+  .card .ph { aspect-ratio: 1/1; display: flex; align-items: center; justify-content: center;
+    background: repeating-linear-gradient(45deg, #151119, #151119 8px, #1c1620 8px, #1c1620 16px);
+    color: #6b5844; font-size: 2em; }
+  .card img { width: 100%; aspect-ratio: 1/1; object-fit: cover; display: none; }
+  .card img.loaded { display: block; }
+  .card .rank { color: #9a8260; font-size: 0.78em; margin-top: 8px; }
+  .card .nm { color: #f5e6c8; font-size: 1.08em; font-weight: bold; margin-top: 2px; }
+  .card .en { color: #8a7a62; font-size: 0.7em; margin-top: 2px; }
+  .card .tt { color: #a8926a; font-size: 0.73em; margin: 4px 8px 0; line-height: 1.5; min-height: 2.2em; }
+  .card a.wiki { display: inline-block; margin: 6px 0 10px; color: #f2b65a; font-size: 0.75em;
+    text-decoration: none; border-bottom: 1px dashed rgba(242,182,90,.5); }
+  .card a.wiki:hover { color: #ffd98a; }
+  footer { text-align: center; color: #6b5844; font-size: 0.85em; padding: 20px 0 40px; }
+</style>
 </head>
 <body>
-<h1>PIC3 圖庫 (pic3.28825252.xyz)</h1>
-<p class="info">共 <b>32</b> 張圖 &#183; 圖源：jetbomb2012.github.io/pic/pic3/ &#183; 格式 WebP 壓縮 &#183; 懶載入 loading="lazy"</p>
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/Harry%20Potter.webp" alt="Harry Potter.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/%E8%94%A1%E4%BE%9D%E6%9E%97.webp" alt="蔡依林.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/003_%E6%AD%90%E5%B7%B4%E9%A6%AC.webp" alt="003_歐巴馬.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/007_%E6%A2%85%E5%85%8B%E7%88%BE.webp" alt="007_梅克爾.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/011_%E8%98%87%E7%B4%8D%E5%85%8B.webp" alt="011_蘇納克.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/015_%E9%A6%AC%E8%8B%B1%E4%B9%9D.webp" alt="015_馬英九.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/019_%E9%9F%93%E5%9C%8B%E7%91%9C.webp" alt="019_韓國瑜.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/023_%E8%B3%88%E4%BC%AF%E6%96%AF.webp" alt="023_賈伯斯.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/027_%E5%BA%AB%E5%85%8B.webp" alt="027_庫克.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/031_%E9%9B%B7%E8%BB%8D.webp" alt="031_雷軍.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/035_%E6%9D%8E%E5%98%89%E8%AA%A0.webp" alt="035_李嘉誠.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/039_%E8%91%A3%E6%98%8E%E7%8F%A0.webp" alt="039_董明珠.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/043_%E5%B8%83%E8%90%8A%E5%BE%B7%C2%B7%E5%BD%BC%E7%89%B9.webp" alt="043_布萊德·彼特.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/047_%E5%B0%8F%E5%8B%9E%E5%8B%83%C2%B7%E9%81%93%E5%B0%BC.webp" alt="047_小勞勃·道尼.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/051_%E5%82%91%E6%A3%AE%C2%B7%E5%8F%B2%E5%A1%94%E6%A3%AE.webp" alt="051_傑森·史塔森.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/055_%E4%BA%A8%E5%88%A9%C2%B7%E5%8D%A1%E7%B6%AD%E7%88%BE.webp" alt="055_亨利·卡維爾.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/059_%E7%8F%8D%E5%A6%AE%E4%BD%9B%C2%B7%E5%8B%9E%E5%80%AB%E6%96%AF.webp" alt="059_珍妮佛·勞倫斯.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/063_%E8%89%BE%E7%91%AA%C2%B7%E5%8F%B2%E6%9D%B1.webp" alt="063_艾瑪·史東.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/067_%E6%BD%94%E8%A5%BF%E5%8D%A1%C2%B7%E8%89%BE%E5%B7%B4.webp" alt="067_潔西卡·艾巴.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/071_%E5%91%A8%E6%9D%B0%E5%80%AB.webp" alt="071_周杰倫.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/075_%E6%88%90%E9%BE%8D.webp" alt="075_成龍.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/079_%E6%B2%88%E9%A8%B0.webp" alt="079_沈騰.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/083_%E5%90%B3%E5%BD%A5%E7%A5%96.webp" alt="083_吳彥祖.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/087_%E6%A5%8A%E5%86%AA.webp" alt="087_楊冪.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/091_%E5%BC%B5%E6%9B%BC%E7%8E%89.webp" alt="091_張曼玉.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/095_%E6%A2%85%E8%89%B7%E8%8A%B3.webp" alt="095_梅艷芳.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/099_%E5%AD%AB%E5%84%B7.webp" alt="099_孫儷.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/103_Markiplier.webp" alt="103_Markiplier.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/107_%E8%94%A1%E9%98%BF%E5%98%8E.webp" alt="107_蔡阿嘎.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/111_%E9%98%BF%E6%BB%B4.webp" alt="111_阿滴.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/115_%E9%82%B0%E6%99%BA%E6%BA%90.webp" alt="115_邰智源.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
-    <img loading="lazy" src="https://jetbomb2012.github.io/pic/pic3/119_%E9%BB%83%E6%B0%8F%E5%85%84%E5%BC%9F.webp" alt="119_黃氏兄弟.webp" width="260" style="display:block;margin:8px;background:#222;border-radius:6px">
+  <div class="hero">
+    <h1>認 識 名 人</h1>
+    <div class="sub">政治人物 ・ 商業名流 ・ 影視名人 ・ YT紅人 —— 一百二十七位風雲人物</div>
+    <div class="stats">
+      <div class="stat"><div class="n" id="st-total">0</div><div class="t">名人</div></div>
+      <div class="stat"><div class="n c-pol" id="st-pol">0</div><div class="t">政治</div></div>
+      <div class="stat"><div class="n c-biz" id="st-biz">0</div><div class="t">商業</div></div>
+      <div class="stat"><div class="n c-ent" id="st-ent">0</div><div class="t">影視</div></div>
+      <div class="stat"><div class="n c-yt" id="st-yt">0</div><div class="t">YT</div></div>
+      <div class="stat"><div class="n" id="st-have">0</div><div class="t">肖像在庫</div></div>
+      <div class="stat"><div class="n" id="st-lack">0</div><div class="t">待補</div></div>
+    </div>
+    <div class="filterbar">
+      <button class="on" data-f="all">全部</button>
+      <button data-f="政治">政治</button>
+      <button data-f="商業">商業</button>
+      <button data-f="影視">影視</button>
+      <button data-f="YT">YT</button>
+      <button data-f="have">在庫</button>
+      <button data-f="lack">待補</button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <footer>認識名人網 ・ 9527 建製於 192.168.2.222:3666 ・ 名單依文師爺 people.csv ・ 肖像：z-image-turbo</footer>
+<script>
+let heroes = [], have = 0;
+
+function card(h) {
+  const div = document.createElement("div");
+  div.className = "card";
+  div.dataset.f = h.group;
+  div.dataset.have = h.img_ok ? "1" : "0";
+  const cls = {政治:"c-pol", 商業:"c-biz", 影視:"c-ent", YT:"c-yt"}[h.group] || "";
+  div.innerHTML = `
+    ${h.img_ok ? `<img loading="lazy" data-src="images/${encodeURIComponent(h.fname).replace('.png','.webp')}" alt="${h.name}">` : `<div class="ph">待補</div>`}
+    <div class="rank">第 ${h.rank} 位</div>
+    <div class="nm">${h.name}</div>
+    <div class="en">${h.en}</div>
+    <div class="tt ${cls}">${h.group}・${h.title}</div>
+    <a class="wiki" href="http://pic3.28825252.xyz/${h.wiki}" target="_blank" rel="noopener">維基介紹 ↗</a>`;
+  return div;
+}
+
+async function probe(h) {
+  try {
+    const r = await fetch(`images/${encodeURIComponent(h.fname).replace('.png','.webp')}`, {method: "HEAD"});
+    return r.ok;
+  } catch (e) { return false; }
+}
+
+function applyFilter(f) {
+  document.querySelectorAll(".card").forEach(c => {
+    const ok = f === "all" ? true :
+               f === "have" ? c.dataset.have === "1" :
+               f === "lack" ? c.dataset.have === "0" : c.dataset.f === f;
+    c.style.display = ok ? "" : "none";
+  });
+}
+
+fetch("heroes.json").then(r => r.json()).then(async data => {
+  heroes = data;
+  const grid = document.getElementById("grid");
+  const fc = {政治:0, 商業:0, 影視:0, YT:0};
+  for (const h of heroes) {
+    h.img_ok = await probe(h);
+    if (h.img_ok) have++;
+    if (fc[h.group] !== undefined) fc[h.group]++;
+    grid.appendChild(card(h));
+  }
+  document.querySelectorAll(".card img").forEach(img => {
+    const probe_img = new Image();
+    probe_img.onload = () => { img.src = img.dataset.src; img.classList.add("loaded");
+      const ph = img.parentElement.querySelector(".ph"); if (ph) ph.remove(); };
+    probe_img.src = img.dataset.src;
+  });
+  document.getElementById("st-total").textContent = heroes.length;
+  document.getElementById("st-have").textContent = have;
+  document.getElementById("st-lack").textContent = heroes.length - have;
+  document.getElementById("st-pol").textContent = fc["政治"];
+  document.getElementById("st-biz").textContent = fc["商業"];
+  document.getElementById("st-ent").textContent = fc["影視"];
+  document.getElementById("st-yt").textContent = fc["YT"];
+  document.querySelectorAll(".filterbar button").forEach(b => {
+    b.onclick = () => {
+      document.querySelectorAll(".filterbar button").forEach(x => x.classList.remove("on"));
+      b.classList.add("on"); applyFilter(b.dataset.f);
+    };
+  });
+});
+</script>
 </body>
 </html>
