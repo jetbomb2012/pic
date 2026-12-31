@@ -1,0 +1,702 @@
+[
+ {
+  "rank": 1,
+  "name": "曹操",
+  "faction": "魏",
+  "title": "魏武帝・曹魏奠基者",
+  "gender": "男"
+ },
+ {
+  "rank": 2,
+  "name": "劉備",
+  "faction": "蜀",
+  "title": "蜀漢昭烈帝",
+  "gender": "男"
+ },
+ {
+  "rank": 3,
+  "name": "孫權",
+  "faction": "吳",
+  "title": "東吳大帝",
+  "gender": "男"
+ },
+ {
+  "rank": 4,
+  "name": "諸葛亮",
+  "faction": "蜀",
+  "title": "蜀漢丞相・臥龍",
+  "gender": "男"
+ },
+ {
+  "rank": 5,
+  "name": "關羽",
+  "faction": "蜀",
+  "title": "漢壽亭侯・武聖",
+  "gender": "男"
+ },
+ {
+  "rank": 6,
+  "name": "張飛",
+  "faction": "蜀",
+  "title": "車騎將軍・西鄉侯",
+  "gender": "男"
+ },
+ {
+  "rank": 7,
+  "name": "趙雲",
+  "faction": "蜀",
+  "title": "鎮軍將軍・常勝將軍",
+  "gender": "男"
+ },
+ {
+  "rank": 8,
+  "name": "呂布",
+  "faction": "群",
+  "title": "飛將・溫侯",
+  "gender": "男"
+ },
+ {
+  "rank": 9,
+  "name": "周瑜",
+  "faction": "吳",
+  "title": "大都督・美周郎",
+  "gender": "男"
+ },
+ {
+  "rank": 10,
+  "name": "司馬懿",
+  "faction": "魏",
+  "title": "晉宣帝・塚虎",
+  "gender": "男"
+ },
+ {
+  "rank": 11,
+  "name": "郭嘉",
+  "faction": "魏",
+  "title": "軍師祭酒・鬼才",
+  "gender": "男"
+ },
+ {
+  "rank": 12,
+  "name": "荀彧",
+  "faction": "魏",
+  "title": "尚書令・王佐之才",
+  "gender": "男"
+ },
+ {
+  "rank": 13,
+  "name": "龐統",
+  "faction": "蜀",
+  "title": "軍師中郎將・鳳雛",
+  "gender": "男"
+ },
+ {
+  "rank": 14,
+  "name": "法正",
+  "faction": "蜀",
+  "title": "尚書令・奇佐",
+  "gender": "男"
+ },
+ {
+  "rank": 15,
+  "name": "陸遜",
+  "faction": "吳",
+  "title": "丞相・大都督",
+  "gender": "男"
+ },
+ {
+  "rank": 16,
+  "name": "魯肅",
+  "faction": "吳",
+  "title": "都督・榻上策",
+  "gender": "男"
+ },
+ {
+  "rank": 17,
+  "name": "姜維",
+  "faction": "蜀",
+  "title": "大將軍・麒麟兒",
+  "gender": "男"
+ },
+ {
+  "rank": 18,
+  "name": "鄧艾",
+  "faction": "魏",
+  "title": "征西將軍・滅蜀名將",
+  "gender": "男"
+ },
+ {
+  "rank": 19,
+  "name": "鍾會",
+  "faction": "魏",
+  "title": "鎮西將軍",
+  "gender": "男"
+ },
+ {
+  "rank": 20,
+  "name": "張遼",
+  "faction": "魏",
+  "title": "前將軍・威震逍遙津",
+  "gender": "男"
+ },
+ {
+  "rank": 21,
+  "name": "夏侯惇",
+  "faction": "魏",
+  "title": "大將軍・盲夏侯",
+  "gender": "男"
+ },
+ {
+  "rank": 22,
+  "name": "夏侯淵",
+  "faction": "魏",
+  "title": "征西將軍・虎步關右",
+  "gender": "男"
+ },
+ {
+  "rank": 23,
+  "name": "徐晃",
+  "faction": "魏",
+  "title": "右將軍・周亞夫之風",
+  "gender": "男"
+ },
+ {
+  "rank": 24,
+  "name": "許褚",
+  "faction": "魏",
+  "title": "武衛將軍・虎痴",
+  "gender": "男"
+ },
+ {
+  "rank": 25,
+  "name": "典韋",
+  "faction": "魏",
+  "title": "武衛校尉・古之惡來",
+  "gender": "男"
+ },
+ {
+  "rank": 26,
+  "name": "馬超",
+  "faction": "蜀",
+  "title": "驃騎將軍・錦馬超",
+  "gender": "男"
+ },
+ {
+  "rank": 27,
+  "name": "黃忠",
+  "faction": "蜀",
+  "title": "後將軍・老當益壯",
+  "gender": "男"
+ },
+ {
+  "rank": 28,
+  "name": "魏延",
+  "faction": "蜀",
+  "title": "征西大將軍・漢中太守",
+  "gender": "男"
+ },
+ {
+  "rank": 29,
+  "name": "甘寧",
+  "faction": "吳",
+  "title": "折衝將軍・錦帆賊",
+  "gender": "男"
+ },
+ {
+  "rank": 30,
+  "name": "太史慈",
+  "faction": "吳",
+  "title": "建昌都尉・神射",
+  "gender": "男"
+ },
+ {
+  "rank": 31,
+  "name": "孫策",
+  "faction": "吳",
+  "title": "討逆將軍・小霸王",
+  "gender": "男"
+ },
+ {
+  "rank": 32,
+  "name": "孫堅",
+  "faction": "吳",
+  "title": "破虜將軍・江東猛虎",
+  "gender": "男"
+ },
+ {
+  "rank": 33,
+  "name": "董卓",
+  "faction": "群",
+  "title": "太師・涼州軍閥",
+  "gender": "男"
+ },
+ {
+  "rank": 34,
+  "name": "袁紹",
+  "faction": "群",
+  "title": "大將軍・冀州牧",
+  "gender": "男"
+ },
+ {
+  "rank": 35,
+  "name": "袁術",
+  "faction": "群",
+  "title": "漢末軍閥・僭號稱帝",
+  "gender": "男"
+ },
+ {
+  "rank": 36,
+  "name": "劉表",
+  "faction": "群",
+  "title": "荊州牧・漢室宗親",
+  "gender": "男"
+ },
+ {
+  "rank": 37,
+  "name": "劉璋",
+  "faction": "群",
+  "title": "益州牧・漢室宗親",
+  "gender": "男"
+ },
+ {
+  "rank": 38,
+  "name": "馬騰",
+  "faction": "群",
+  "title": "西涼太守",
+  "gender": "男"
+ },
+ {
+  "rank": 39,
+  "name": "韓遂",
+  "faction": "群",
+  "title": "西涼軍閥",
+  "gender": "男"
+ },
+ {
+  "rank": 40,
+  "name": "公孫瓚",
+  "faction": "群",
+  "title": "幽州牧・白馬將軍",
+  "gender": "男"
+ },
+ {
+  "rank": 41,
+  "name": "貂蟬",
+  "faction": "群",
+  "title": "閉月之姿・連環計女主",
+  "gender": "女"
+ },
+ {
+  "rank": 42,
+  "name": "大喬",
+  "faction": "吳",
+  "title": "喬公長女・孫策之妻",
+  "gender": "女"
+ },
+ {
+  "rank": 43,
+  "name": "小喬",
+  "faction": "吳",
+  "title": "喬公次女・周瑜之妻",
+  "gender": "女"
+ },
+ {
+  "rank": 44,
+  "name": "孫尚香",
+  "faction": "吳",
+  "title": "孫權之妹・弓馬嫻熟",
+  "gender": "女"
+ },
+ {
+  "rank": 45,
+  "name": "黃月英",
+  "faction": "蜀",
+  "title": "諸葛亮之妻・才女機巧",
+  "gender": "女"
+ },
+ {
+  "rank": 46,
+  "name": "蔡文姬",
+  "faction": "漢",
+  "title": "一代才女・胡笳十八拍",
+  "gender": "女"
+ },
+ {
+  "rank": 47,
+  "name": "甄姬",
+  "faction": "魏",
+  "title": "文昭皇后・洛神之姿",
+  "gender": "女"
+ },
+ {
+  "rank": 48,
+  "name": "祝融夫人",
+  "faction": "群",
+  "title": "南蠻王孟獲之妻・火神後裔",
+  "gender": "女"
+ },
+ {
+  "rank": 49,
+  "name": "曹丕",
+  "faction": "魏",
+  "title": "魏文帝",
+  "gender": "男"
+ },
+ {
+  "rank": 50,
+  "name": "曹植",
+  "faction": "魏",
+  "title": "陳思王・七步成詩",
+  "gender": "男"
+ },
+ {
+  "rank": 51,
+  "name": "劉禪",
+  "faction": "蜀",
+  "title": "蜀漢後主",
+  "gender": "男"
+ },
+ {
+  "rank": 52,
+  "name": "曹仁",
+  "faction": "魏",
+  "title": "大司馬・天人",
+  "gender": "男"
+ },
+ {
+  "rank": 53,
+  "name": "曹洪",
+  "faction": "魏",
+  "title": "驃騎將軍",
+  "gender": "男"
+ },
+ {
+  "rank": 54,
+  "name": "曹真",
+  "faction": "魏",
+  "title": "大司馬・上軍大將軍",
+  "gender": "男"
+ },
+ {
+  "rank": 55,
+  "name": "司馬師",
+  "faction": "魏",
+  "title": "晉景帝",
+  "gender": "男"
+ },
+ {
+  "rank": 56,
+  "name": "司馬昭",
+  "faction": "魏",
+  "title": "晉文帝・路人皆知",
+  "gender": "男"
+ },
+ {
+  "rank": 57,
+  "name": "諸葛恪",
+  "faction": "吳",
+  "title": "太傅・諸葛亮之侄",
+  "gender": "男"
+ },
+ {
+  "rank": 58,
+  "name": "陸抗",
+  "faction": "吳",
+  "title": "大司馬・吳國最後名將",
+  "gender": "男"
+ },
+ {
+  "rank": 59,
+  "name": "呂蒙",
+  "faction": "吳",
+  "title": "大都督・白衣渡江",
+  "gender": "男"
+ },
+ {
+  "rank": 60,
+  "name": "程普",
+  "faction": "吳",
+  "title": "蕩寇將軍・十二虎臣之首",
+  "gender": "男"
+ },
+ {
+  "rank": 61,
+  "name": "黃蓋",
+  "faction": "吳",
+  "title": "偏將軍・苦肉計",
+  "gender": "男"
+ },
+ {
+  "rank": 62,
+  "name": "韓當",
+  "faction": "吳",
+  "title": "昭武將軍・十二虎臣",
+  "gender": "男"
+ },
+ {
+  "rank": 63,
+  "name": "周泰",
+  "faction": "吳",
+  "title": "平虜將軍・遍體鱗傷",
+  "gender": "男"
+ },
+ {
+  "rank": 64,
+  "name": "關平",
+  "faction": "蜀",
+  "title": "虎賁中郎將・關羽長子",
+  "gender": "男"
+ },
+ {
+  "rank": 65,
+  "name": "陳武",
+  "faction": "吳",
+  "title": "偏將軍・十二虎臣",
+  "gender": "男"
+ },
+ {
+  "rank": 66,
+  "name": "凌統",
+  "faction": "吳",
+  "title": "偏將軍・江表虎臣",
+  "gender": "男"
+ },
+ {
+  "rank": 67,
+  "name": "丁奉",
+  "faction": "吳",
+  "title": "大將軍・雪中奮短兵",
+  "gender": "男"
+ },
+ {
+  "rank": 68,
+  "name": "徐盛",
+  "faction": "吳",
+  "title": "安東將軍・疑城退敵",
+  "gender": "男"
+ },
+ {
+  "rank": 69,
+  "name": "張昭",
+  "faction": "吳",
+  "title": "輔吳將軍・內事不決",
+  "gender": "男"
+ },
+ {
+  "rank": 70,
+  "name": "周倉",
+  "faction": "蜀",
+  "title": "關羽部將・扛青龍刀",
+  "gender": "男"
+ },
+ {
+  "rank": 71,
+  "name": "張郃",
+  "faction": "魏",
+  "title": "征西車騎將軍・巧變",
+  "gender": "男"
+ },
+ {
+  "rank": 72,
+  "name": "于禁",
+  "faction": "魏",
+  "title": "左將軍・五子良將",
+  "gender": "男"
+ },
+ {
+  "rank": 73,
+  "name": "樂進",
+  "faction": "魏",
+  "title": "右將軍・驍果先登",
+  "gender": "男"
+ },
+ {
+  "rank": 74,
+  "name": "李典",
+  "faction": "魏",
+  "title": "破虜將軍・儒將",
+  "gender": "男"
+ },
+ {
+  "rank": 75,
+  "name": "龐德",
+  "faction": "魏",
+  "title": "立義將軍・抬櫬決戰",
+  "gender": "男"
+ },
+ {
+  "rank": 76,
+  "name": "文聘",
+  "faction": "魏",
+  "title": "江夏太守・鎮荊江",
+  "gender": "男"
+ },
+ {
+  "rank": 77,
+  "name": "臧霸",
+  "faction": "魏",
+  "title": "鎮東將軍・泰山豪帥",
+  "gender": "男"
+ },
+ {
+  "rank": 78,
+  "name": "徐庶",
+  "faction": "魏",
+  "title": "元直・進曹營不獻一策",
+  "gender": "男"
+ },
+ {
+  "rank": 79,
+  "name": "郭淮",
+  "faction": "魏",
+  "title": "征西將軍",
+  "gender": "男"
+ },
+ {
+  "rank": 80,
+  "name": "陳泰",
+  "faction": "魏",
+  "title": "征西將軍・薑維剋星",
+  "gender": "男"
+ },
+ {
+  "rank": 81,
+  "name": "馬岱",
+  "faction": "蜀",
+  "title": "平北將軍",
+  "gender": "男"
+ },
+ {
+  "rank": 82,
+  "name": "王平",
+  "faction": "蜀",
+  "title": "鎮北大將軍・無當飛軍",
+  "gender": "男"
+ },
+ {
+  "rank": 83,
+  "name": "廖化",
+  "faction": "蜀",
+  "title": "右車騎將軍",
+  "gender": "男"
+ },
+ {
+  "rank": 84,
+  "name": "馬良",
+  "faction": "蜀",
+  "title": "侍中・白眉最良",
+  "gender": "男"
+ },
+ {
+  "rank": 85,
+  "name": "馬謖",
+  "faction": "蜀",
+  "title": "參軍・失街亭",
+  "gender": "男"
+ },
+ {
+  "rank": 86,
+  "name": "蔣琬",
+  "faction": "蜀",
+  "title": "大司馬・諸葛繼任者",
+  "gender": "男"
+ },
+ {
+  "rank": 87,
+  "name": "費禕",
+  "faction": "蜀",
+  "title": "大將軍・蜀漢四相",
+  "gender": "男"
+ },
+ {
+  "rank": 88,
+  "name": "董允",
+  "faction": "蜀",
+  "title": "侍中・蜀漢四相",
+  "gender": "男"
+ },
+ {
+  "rank": 89,
+  "name": "劉封",
+  "faction": "蜀",
+  "title": "副軍將軍・劉備義子",
+  "gender": "男"
+ },
+ {
+  "rank": 90,
+  "name": "張角",
+  "faction": "群",
+  "title": "黃巾之亂首領・大賢良師",
+  "gender": "男"
+ },
+ {
+  "rank": 91,
+  "name": "華雄",
+  "faction": "群",
+  "title": "董卓部將・汜水關悍將",
+  "gender": "男"
+ },
+ {
+  "rank": 92,
+  "name": "顏良",
+  "faction": "群",
+  "title": "袁紹上將・白馬之圍",
+  "gender": "男"
+ },
+ {
+  "rank": 93,
+  "name": "文醜",
+  "faction": "群",
+  "title": "袁紹上將・延津之戰",
+  "gender": "男"
+ },
+ {
+  "rank": 94,
+  "name": "高順",
+  "faction": "群",
+  "title": "呂布部將・陷陣營",
+  "gender": "男"
+ },
+ {
+  "rank": 95,
+  "name": "陳宮",
+  "faction": "群",
+  "title": "呂布謀士・捉放曹",
+  "gender": "男"
+ },
+ {
+  "rank": 96,
+  "name": "田豐",
+  "faction": "群",
+  "title": "袁紹謀士・剛而犯上",
+  "gender": "男"
+ },
+ {
+  "rank": 97,
+  "name": "沮授",
+  "faction": "群",
+  "title": "袁紹謀士・監軍",
+  "gender": "男"
+ },
+ {
+  "rank": 98,
+  "name": "許攸",
+  "faction": "群",
+  "title": "袁紹謀士・烏巢獻策",
+  "gender": "男"
+ },
+ {
+  "rank": 99,
+  "name": "賈詡",
+  "faction": "魏",
+  "title": "太尉・毒士",
+  "gender": "男"
+ },
+ {
+  "rank": 100,
+  "name": "李儒",
+  "faction": "群",
+  "title": "董卓謀主",
+  "gender": "男"
+ }
+]
