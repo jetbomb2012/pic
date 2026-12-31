@@ -38,8 +38,7 @@
     background: repeating-linear-gradient(45deg, #1d160e, #1d160e 8px, #241c11 8px, #241c11 16px);
     color: #6b5844; font-size: 2.2em;
   }
-  .card img { width: 100%; aspect-ratio: 1/1; object-fit: cover; display: none; }
-  .card img.loaded { display: block; }
+  .card img { width: 100%; aspect-ratio: 1/1; object-fit: cover; }
   .card .rank { color: #9a8260; font-size: 0.8em; margin-top: 8px; }
   .card .nick { color: #f0c75e; font-size: 1.05em; margin: 2px 0; }
   .card .nm { color: #f5e6c8; font-size: 1.3em; font-weight: bold; letter-spacing: 0.1em; }
@@ -74,15 +73,19 @@ function card(h) {
   const div = document.createElement("div");
   div.className = "card";
   div.dataset.k = h.rank <= 36 ? "tian" : "di";
-  div.dataset.have = h.img_ok ? "1" : "0";
   div.innerHTML = `
-    ${h.img_ok ? `<img data-src="images/${h.name}.png" alt="${h.name}">` : `<div class="ph">待補</div>`}
+    <img src="images/${encodeURIComponent(h.name)}.webp" loading="lazy" alt="${h.name}" onerror="onImgErr(this)">
     <div class="rank">第 ${h.rank} 位</div>
     <div class="nick">${h.nick}</div>
     <div class="nm">${h.name}</div>
     <div class="st">${h.star}</div>`;
   return div;
 }
+
+window.onImgErr = function(img) {
+  img.onerror = null;
+  img.outerHTML = '<div class="ph">待補</div>';
+};
 
 async function probe(h) {
   try {
@@ -100,22 +103,25 @@ function applyFilter(f) {
   });
 }
 
-fetch("heroes.json").then(r => r.json()).then(async data => {
+fetch("heroes.json").then(r => r.json()).then(data => {
   heroes = data;
   const grid = document.getElementById("grid");
+  // 資料載入後立即渲染 108 卡，不等探測，不阻塞
   for (const h of heroes) {
-    h.img_ok = await probe(h);
-    if (h.img_ok) have++;
     grid.appendChild(card(h));
   }
-  document.querySelectorAll(".card img").forEach(img => {
-    const probe_img = new Image();
-    probe_img.onload = () => { img.src = img.dataset.src; img.classList.add("loaded");
-      const ph = img.parentElement.querySelector(".ph"); if (ph) ph.remove(); };
-    probe_img.src = img.dataset.src;
+  document.getElementById("st-total").textContent = heroes.length;
+  // 探測改並行 Promise.all，不逐張 await 阻塞渲染
+  Promise.all(heroes.map(probe)).then(results => {
+    have = 0;
+    results.forEach((ok, i) => {
+      const c = grid.children[i];
+      c.dataset.have = ok ? "1" : "0";
+      if (ok) have++;
+    });
+    document.getElementById("st-have").textContent = have;
+    document.getElementById("st-lack").textContent = heroes.length - have;
   });
-  document.getElementById("st-have").textContent = have;
-  document.getElementById("st-lack").textContent = 108 - have;
   document.querySelectorAll(".filterbar button").forEach(b => {
     b.onclick = () => {
       document.querySelectorAll(".filterbar button").forEach(x => x.classList.remove("on"));
